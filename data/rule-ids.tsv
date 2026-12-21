@@ -1,0 +1,149 @@
+rule_id	country_code	feature_scope	scope_policy	written_form	candidate
+lr:ca:province-or-territory:print-opt-in:alberta:alta	CA	province_or_territory	print_opt_in	Alberta	Alta.
+lr:ca:province-or-territory:print-opt-in:british-columbia:b-c	CA	province_or_territory	print_opt_in	British Columbia	B.C.
+lr:ca:province-or-territory:print-opt-in:manitoba:man	CA	province_or_territory	print_opt_in	Manitoba	Man.
+lr:ca:province-or-territory:print-opt-in:new-brunswick:n-b	CA	province_or_territory	print_opt_in	New Brunswick	N.B.
+lr:ca:province-or-territory:print-opt-in:newfoundland-and-labrador:n-l	CA	province_or_territory	print_opt_in	Newfoundland and Labrador	N.L.
+lr:ca:province-or-territory:print-opt-in:northwest-territories:n-w-t	CA	province_or_territory	print_opt_in	Northwest Territories	N.W.T.
+lr:ca:province-or-territory:print-opt-in:nova-scotia:n-s	CA	province_or_territory	print_opt_in	Nova Scotia	N.S.
+lr:ca:province-or-territory:print-opt-in:ontario:ont	CA	province_or_territory	print_opt_in	Ontario	Ont.
+lr:ca:province-or-territory:print-opt-in:prince-edward-island:p-e-i	CA	province_or_territory	print_opt_in	Prince Edward Island	P.E.I.
+lr:ca:province-or-territory:print-opt-in:quebec:que	CA	province_or_territory	print_opt_in	Quebec	Que.
+lr:ca:province-or-territory:print-opt-in:saskatchewan:sask	CA	province_or_territory	print_opt_in	Saskatchewan	Sask.
+lr:ca:province-or-territory:print-opt-in:yukon:yk	CA	province_or_territory	print_opt_in	Yukon	Yk.
+lr:ca:province-or-territory:postal-opt-in:alberta:ab	CA	province_or_territory	postal_opt_in	Alberta	AB
+lr:ca:province-or-territory:postal-opt-in:british-columbia:bc	CA	province_or_territory	postal_opt_in	British Columbia	BC
+lr:ca:province-or-territory:postal-opt-in:manitoba:mb	CA	province_or_territory	postal_opt_in	Manitoba	MB
+lr:ca:province-or-territory:postal-opt-in:new-brunswick:nb	CA	province_or_territory	postal_opt_in	New Brunswick	NB
+lr:ca:province-or-territory:postal-opt-in:newfoundland-and-labrador:nl	CA	province_or_territory	postal_opt_in	Newfoundland and Labrador	NL
+lr:ca:province-or-territory:postal-opt-in:northwest-territories:nt	CA	province_or_territory	postal_opt_in	Northwest Territories	NT
+lr:ca:province-or-territory:postal-opt-in:nova-scotia:ns	CA	province_or_territory	postal_opt_in	Nova Scotia	NS
+lr:ca:province-or-territory:postal-opt-in:nunavut:nu	CA	province_or_territory	postal_opt_in	Nunavut	NU
+lr:ca:province-or-territory:postal-opt-in:ontario:on	CA	province_or_territory	postal_opt_in	Ontario	ON
+lr:ca:province-or-territory:postal-opt-in:prince-edward-island:pe	CA	province_or_territory	postal_opt_in	Prince Edward Island	PE
+lr:ca:province-or-territory:postal-opt-in:quebec:qc	CA	province_or_territory	postal_opt_in	Quebec	QC
+lr:ca:province-or-territory:postal-opt-in:saskatchewan:sk	CA	province_or_territory	postal_opt_in	Saskatchewan	SK
+lr:ca:province-or-territory:postal-opt-in:yukon:yt	CA	province_or_territory	postal_opt_in	Yukon	YT
+lr:ca:proper-name:protect-full:mount	CA	proper_name	protect_full	Mount	
+lr:ca:proper-name:protect-full:saint	CA	proper_name	protect_full	Saint	
+lr:ca:proper-name:protect-full:point	CA	proper_name	protect_full	Point	
+lr:ca:proper-name:protect-full:island	CA	proper_name	protect_full	Island	
+lr:ca:proper-name:protect-full:port	CA	proper_name	protect_full	Port	
+lr:ca:proper-name:protect-full:north	CA	proper_name	protect_full	North	
+lr:ca:proper-name:protect-full:fort	CA	proper_name	protect_full	Fort	
+lr:ca:proper-name:protect-full:county	CA	proper_name	protect_full	County	
+lr:us:state-or-district:postal-opt-in:alabama:al	US	state_or_district	postal_opt_in	Alabama	AL
+lr:us:state-or-district:postal-opt-in:alaska:ak	US	state_or_district	postal_opt_in	Alaska	AK
+lr:us:state-or-district:postal-opt-in:arizona:az	US	state_or_district	postal_opt_in	Arizona	AZ
+lr:us:state-or-district:postal-opt-in:arkansas:ar	US	state_or_district	postal_opt_in	Arkansas	AR
+lr:us:state-or-district:postal-opt-in:california:ca	US	state_or_district	postal_opt_in	California	CA
+lr:us:state-or-district:postal-opt-in:colorado:co	US	state_or_district	postal_opt_in	Colorado	CO
+lr:us:state-or-district:postal-opt-in:connecticut:ct	US	state_or_district	postal_opt_in	Connecticut	CT
+lr:us:state-or-district:postal-opt-in:delaware:de	US	state_or_district	postal_opt_in	Delaware	DE
+lr:us:state-or-district:postal-opt-in:district-of-columbia:dc	US	state_or_district	postal_opt_in	District of Columbia	DC
+lr:us:state-or-district:postal-opt-in:florida:fl	US	state_or_district	postal_opt_in	Florida	FL
+lr:us:state-or-district:postal-opt-in:georgia:ga	US	state_or_district	postal_opt_in	Georgia	GA
+lr:us:state-or-district:postal-opt-in:hawaii:hi	US	state_or_district	postal_opt_in	Hawaii	HI
+lr:us:state-or-district:postal-opt-in:idaho:id	US	state_or_district	postal_opt_in	Idaho	ID
+lr:us:state-or-district:postal-opt-in:illinois:il	US	state_or_district	postal_opt_in	Illinois	IL
+lr:us:state-or-district:postal-opt-in:indiana:in	US	state_or_district	postal_opt_in	Indiana	IN
+lr:us:state-or-district:postal-opt-in:iowa:ia	US	state_or_district	postal_opt_in	Iowa	IA
+lr:us:state-or-district:postal-opt-in:kansas:ks	US	state_or_district	postal_opt_in	Kansas	KS
+lr:us:state-or-district:postal-opt-in:kentucky:ky	US	state_or_district	postal_opt_in	Kentucky	KY
+lr:us:state-or-district:postal-opt-in:louisiana:la	US	state_or_district	postal_opt_in	Louisiana	LA
+lr:us:state-or-district:postal-opt-in:maine:me	US	state_or_district	postal_opt_in	Maine	ME
+lr:us:state-or-district:postal-opt-in:maryland:md	US	state_or_district	postal_opt_in	Maryland	MD
+lr:us:state-or-district:postal-opt-in:massachusetts:ma	US	state_or_district	postal_opt_in	Massachusetts	MA
+lr:us:state-or-district:postal-opt-in:michigan:mi	US	state_or_district	postal_opt_in	Michigan	MI
+lr:us:state-or-district:postal-opt-in:minnesota:mn	US	state_or_district	postal_opt_in	Minnesota	MN
+lr:us:state-or-district:postal-opt-in:mississippi:ms	US	state_or_district	postal_opt_in	Mississippi	MS
+lr:us:state-or-district:postal-opt-in:missouri:mo	US	state_or_district	postal_opt_in	Missouri	MO
+lr:us:state-or-district:postal-opt-in:montana:mt	US	state_or_district	postal_opt_in	Montana	MT
+lr:us:state-or-district:postal-opt-in:nebraska:ne	US	state_or_district	postal_opt_in	Nebraska	NE
+lr:us:state-or-district:postal-opt-in:nevada:nv	US	state_or_district	postal_opt_in	Nevada	NV
+lr:us:state-or-district:postal-opt-in:new-hampshire:nh	US	state_or_district	postal_opt_in	New Hampshire	NH
+lr:us:state-or-district:postal-opt-in:new-jersey:nj	US	state_or_district	postal_opt_in	New Jersey	NJ
+lr:us:state-or-district:postal-opt-in:new-mexico:nm	US	state_or_district	postal_opt_in	New Mexico	NM
+lr:us:state-or-district:postal-opt-in:new-york:ny	US	state_or_district	postal_opt_in	New York	NY
+lr:us:state-or-district:postal-opt-in:north-carolina:nc	US	state_or_district	postal_opt_in	North Carolina	NC
+lr:us:state-or-district:postal-opt-in:north-dakota:nd	US	state_or_district	postal_opt_in	North Dakota	ND
+lr:us:state-or-district:postal-opt-in:ohio:oh	US	state_or_district	postal_opt_in	Ohio	OH
+lr:us:state-or-district:postal-opt-in:oklahoma:ok	US	state_or_district	postal_opt_in	Oklahoma	OK
+lr:us:state-or-district:postal-opt-in:oregon:or	US	state_or_district	postal_opt_in	Oregon	OR
+lr:us:state-or-district:postal-opt-in:pennsylvania:pa	US	state_or_district	postal_opt_in	Pennsylvania	PA
+lr:us:state-or-district:postal-opt-in:rhode-island:ri	US	state_or_district	postal_opt_in	Rhode Island	RI
+lr:us:state-or-district:postal-opt-in:south-carolina:sc	US	state_or_district	postal_opt_in	South Carolina	SC
+lr:us:state-or-district:postal-opt-in:south-dakota:sd	US	state_or_district	postal_opt_in	South Dakota	SD
+lr:us:state-or-district:postal-opt-in:tennessee:tn	US	state_or_district	postal_opt_in	Tennessee	TN
+lr:us:state-or-district:postal-opt-in:texas:tx	US	state_or_district	postal_opt_in	Texas	TX
+lr:us:state-or-district:postal-opt-in:utah:ut	US	state_or_district	postal_opt_in	Utah	UT
+lr:us:state-or-district:postal-opt-in:vermont:vt	US	state_or_district	postal_opt_in	Vermont	VT
+lr:us:state-or-district:postal-opt-in:virginia:va	US	state_or_district	postal_opt_in	Virginia	VA
+lr:us:state-or-district:postal-opt-in:washington:wa	US	state_or_district	postal_opt_in	Washington	WA
+lr:us:state-or-district:postal-opt-in:west-virginia:wv	US	state_or_district	postal_opt_in	West Virginia	WV
+lr:us:state-or-district:postal-opt-in:wisconsin:wi	US	state_or_district	postal_opt_in	Wisconsin	WI
+lr:us:state-or-district:postal-opt-in:wyoming:wy	US	state_or_district	postal_opt_in	Wyoming	WY
+lr:us:map-generic:historical-map-review:mount:mt	US	map_generic	historical_map_review	Mount	Mt
+lr:us:map-generic:historical-map-review:mountain:mtn	US	map_generic	historical_map_review	Mountain	Mtn
+lr:us:map-generic:historical-map-review:creek:cr	US	map_generic	historical_map_review	Creek	Cr
+lr:us:map-generic:blocked-collision:range-river-run:r	US	map_generic	blocked_collision	Range;river;run	R
+lr:za:province:census-style-review:western-cape:wc	ZA	province	census_style_review	Western Cape	WC
+lr:za:province:census-style-review:eastern-cape:ec	ZA	province	census_style_review	Eastern Cape	EC
+lr:za:province:census-style-review:northern-cape:nc	ZA	province	census_style_review	Northern Cape	NC
+lr:za:province:census-style-review:free-state:fs	ZA	province	census_style_review	Free State	FS
+lr:za:province:census-style-review:kwazulu-natal:kzn	ZA	province	census_style_review	KwaZulu-Natal	KZN
+lr:za:province:census-style-review:north-west:nw	ZA	province	census_style_review	North West	NW
+lr:za:province:census-style-review:gauteng:gp	ZA	province	census_style_review	Gauteng	GP
+lr:za:province:census-style-review:mpumalanga:mp	ZA	province	census_style_review	Mpumalanga	MP
+lr:za:province:census-style-review:limpopo:lp	ZA	province	census_style_review	Limpopo	LP
+lr:za:historic-province:historical-search-only:cape:c	ZA	historic_province	historical_search_only	Cape	C
+lr:za:historic-province:historical-search-only:natal:n	ZA	historic_province	historical_search_only	Natal	N
+lr:za:historic-province:historical-search-only:orange-free-state:ofs	ZA	historic_province	historical_search_only	Orange Free State	OFS
+lr:za:historic-province:historical-search-only:transvaal:t	ZA	historic_province	historical_search_only	Transvaal	T
+lr:my:typed-generic:topographic-style-review:bukit:bkt	MY	typed_generic	topographic_style_review	Bukit	Bkt.
+lr:my:typed-generic:topographic-style-review:batu:bt	MY	typed_generic	topographic_style_review	Batu	Bt.
+lr:my:typed-generic:topographic-style-review:gunung:g	MY	typed_generic	topographic_style_review	Gunung	G.
+lr:my:typed-generic:topographic-style-review:sungai:sg	MY	typed_generic	topographic_style_review	Sungai	Sg.
+lr:my:typed-generic:topographic-style-review:tanjung:tg	MY	typed_generic	topographic_style_review	Tanjung	Tg.
+lr:my:typed-generic:topographic-style-review:teluk:tlk	MY	typed_generic	topographic_style_review	Teluk	Tlk.
+lr:my:typed-generic:topographic-style-review:kampung:kg	MY	typed_generic	topographic_style_review	Kampung	Kg.
+lr:my:typed-generic:topographic-style-review:kepulauan:kep	MY	typed_generic	topographic_style_review	Kepulauan	Kep.
+lr:my:typed-generic:topographic-style-review:hutan-rizab:h-r	MY	typed_generic	topographic_style_review	Hutan Rizab	H.R.
+lr:my:typed-generic:topographic-style-review:lembah:lmbh	MY	typed_generic	topographic_style_review	Lembah	Lmbh.
+lr:my:typed-generic:topographic-style-review:muara:mu	MY	typed_generic	topographic_style_review	Muara	Mu.
+lr:my:typed-generic:topographic-style-review:permatang:pmtg	MY	typed_generic	topographic_style_review	Permatang	Pmtg.
+lr:my:typed-generic:topographic-style-review:taman:tmn	MY	typed_generic	topographic_style_review	Taman	Tmn.
+lr:my:typed-generic:topographic-style-review:parit:pt	MY	typed_generic	topographic_style_review	Parit	Pt.
+lr:my:typed-generic:topographic-style-review:utara:u	MY	typed_generic	topographic_style_review	Utara	U
+lr:my:typed-generic:topographic-style-review:timur:t	MY	typed_generic	topographic_style_review	Timur	T
+lr:my:typed-generic:blocked-collision:pulau-anak-pulau:p	MY	typed_generic	blocked_collision	Pulau;anak pulau	P.
+lr:vn:typed-generic:topographic-style-review:song:sg	VN	typed_generic	topographic_style_review	Sông	Sg.
+lr:vn:typed-generic:topographic-style-review:suoi:s	VN	typed_generic	topographic_style_review	Suối	S.
+lr:vn:typed-generic:topographic-style-review:nui:n	VN	typed_generic	topographic_style_review	Núi	N.
+lr:vn:typed-generic:topographic-style-review:day-nui:dn	VN	typed_generic	topographic_style_review	Dãy núi	DN.
+lr:vn:typed-generic:topographic-style-review:ao:u1102e	VN	typed_generic	topographic_style_review	Đảo	Đ.
+lr:vn:typed-generic:topographic-style-review:quan-ao:q	VN	typed_generic	topographic_style_review	Quần đảo	QĐ.
+lr:vn:typed-generic:topographic-style-review:vinh:v	VN	typed_generic	topographic_style_review	Vịnh	V.
+lr:vn:typed-generic:topographic-style-review:vuon-quoc-gia:vqg	VN	typed_generic	topographic_style_review	Vườn Quốc gia	VQG.
+lr:vn:typed-generic:topographic-style-review:khu-bao-ton-thien-nhien:kbttn	VN	typed_generic	topographic_style_review	Khu bảo tồn thiên nhiên	KBTTN.
+lr:vn:typed-generic:topographic-style-review:phuong:phg	VN	typed_generic	topographic_style_review	Phường	Phg.
+lr:vn:typed-generic:topographic-style-review:thanh-pho:tp	VN	typed_generic	topographic_style_review	Thành phố	TP.
+lr:vn:typed-generic:blocked-collision:hon-huoi-hoay-huyen:h	VN	typed_generic	blocked_collision	Hòn;Huổi;Hoay;Huyện	H.
+lr:vn:typed-generic:blocked-collision:bien-ban-buon:b	VN	typed_generic	blocked_collision	Biển;Bản;buôn	B.
+lr:vn:typed-generic:blocked-collision:ban-ao-buu-ien:b	VN	typed_generic	blocked_collision	Bán đảo;Bưu điện	BĐ.
+lr:vn:administrative-generic:historic-standard-review:thi-xa:tx	VN	administrative_generic	historic_standard_review	Thị xã	TX.
+lr:vn:administrative-generic:historic-standard-review:thi-tran:tt	VN	administrative_generic	historic_standard_review	Thị trấn	TT.
+lr:vn:administrative-generic:historic-standard-review:quan:q	VN	administrative_generic	historic_standard_review	Quận	Q.
+lr:vn:administrative-generic:historic-standard-review:huyen:h	VN	administrative_generic	historic_standard_review	Huyện	H.
+lr:th:administrative-generic:typed-review:ue08e31e07e2be27e31e14:ue082e	TH	administrative_generic	typed_review	จังหวัด	จ.
+lr:th:administrative-generic:typed-review:ue2de33e40e20e2d:ue2d2e	TH	administrative_generic	typed_review	อำเภอ	อ.
+lr:th:administrative-generic:typed-review:ue15e33e1ae25:ue152e	TH	administrative_generic	typed_review	ตำบล	ต.
+lr:th:administrative-generic:typed-review:ue2be21e39e48e1ae49e32e19:ue212e	TH	administrative_generic	typed_review	หมู่บ้าน	ม.
+lr:th:administrative-generic:typed-review:ue16e19e19:ue162e	TH	administrative_generic	typed_review	ถนน	ถ.
+lr:mx:mountain-generic:topographic-style-review:cerro:c	MX	mountain_generic	topographic_style_review	Cerro	C.
+lr:tw:street-generic:translation-style-review:u59279053:blvd	TW	street_generic	translation_style_review	大道	Blvd.
+lr:tw:street-generic:translation-style-review:u8def:rd	TW	street_generic	translation_style_review	路	Rd.
+lr:tw:street-generic:translation-style-review:u8857:st	TW	street_generic	translation_style_review	街	St.
+lr:tw:street-generic:translation-style-review:u5df7:ln	TW	street_generic	translation_style_review	巷	Ln.
+lr:dz:proper-name:protect-full:oued	DZ	proper_name	protect_full	Oued	
+lr:dz:proper-name:protect-full:djebel	DZ	proper_name	protect_full	Djebel	

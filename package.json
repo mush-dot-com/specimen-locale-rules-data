@@ -1,0 +1,43 @@
+{
+  "name": "specimen-locale-rules-data",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "dist-node",
+    "data",
+    "README.md",
+    "THIRD-PARTY-LICENSES.md",
+    "DATA-SOURCES-AND-LICENSES.md",
+    "CHANGELOG.md"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist-node/src-node/index.d.ts",
+      "import": "./dist-node/src-node/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-tests/tests/locale-rules-data.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/mush-dot-com/specimen-locale-rules-data",
+  "homepage": "https://mush-dot-com.github.io/specimen-locale-rules-data/"
+}
