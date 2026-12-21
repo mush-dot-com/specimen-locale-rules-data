@@ -2,11 +2,16 @@
 
 Browse 148 place-name rules across nine country and region codes. Check which abbreviations are ambiguous, protected or suitable for a specific context.
 
-[Live demo](https://mush-dot-com.github.io/specimen-locale-rules-data/) · [Release files](https://github.com/mush-dot-com/specimen-locale-rules-data/releases/latest) · [Companion project](https://github.com/mush-dot-com/specimen-locality-expander)
+**[Try it in your browser](https://mush-dot-com.github.io/specimen-locale-rules-data/)** · [All 7 tools / 用途別一覧](#biolabeler-tools) · [Release files](https://github.com/mush-dot-com/specimen-locale-rules-data/releases/latest) · [Companion project](https://github.com/mush-dot-com/specimen-locality-expander)
+
+Search for California and follow Source to check when CA applies.<br>
+「California」で検索し、Sourceから略記の根拠を確認できます。
 
 ## Try it in Node.js 20+
 
-Install from the GitHub release in your project. Save the example as example.mjs and run `node example.mjs`.
+Install from the GitHub release. Save the example as `example.mjs` and run `node example.mjs`.
+
+[Open the runnable example / 実行用サンプル](examples/quickstart.mjs)
 
 ```sh
 npm install https://github.com/mush-dot-com/specimen-locale-rules-data/releases/download/v0.2.0/specimen-locale-rules-data-0.2.0.tgz
@@ -48,3 +53,17 @@ npm pack --dry-run --json
 - [CHANGELOG.md](./CHANGELOG.md) / [THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md) / [DATA-SOURCES-AND-LICENSES.md](./DATA-SOURCES-AND-LICENSES.md)
 
 [MIT license](LICENSE) · See data notices above.
+
+## BioLabeler tools
+
+Choose by task. Each demo works with sample data. Please keep real collecting sites out of public issues.
+
+| Task / 用途 | Source / コード | Try / 体験 |
+|---|---|---|
+| Check browser GPS readings · GPS測位の品質判定 | [field-gps-quality](https://github.com/mush-dot-com/field-gps-quality) | [Demo](https://mush-dot-com.github.io/field-gps-quality/demo/) |
+| Format a field label · 採集ラベルの作成 | [specimen-field-label-kit](https://github.com/mush-dot-com/specimen-field-label-kit) | [Demo](https://mush-dot-com.github.io/specimen-field-label-kit/) |
+| Expand label abbreviations · 地名略語の展開 | [specimen-locality-expander](https://github.com/mush-dot-com/specimen-locality-expander) | [Demo](https://mush-dot-com.github.io/specimen-locality-expander/) |
+| Look up regional rules · 国別ルールの確認 | **specimen-locale-rules-data** | [Demo](https://mush-dot-com.github.io/specimen-locale-rules-data/) |
+| Trace a historical locality · 旧地名の照合 | [specimen-locality-kit](https://github.com/mush-dot-com/specimen-locality-kit) | [Demo](https://mush-dot-com.github.io/specimen-locality-kit/) |
+| Inspect historical evidence · 旧地名の根拠資料 | [specimen-world-history-data](https://github.com/mush-dot-com/specimen-world-history-data) | [Demo](https://mush-dot-com.github.io/specimen-world-history-data/) |
+| Check natural feature coverage · 山・川などの収録範囲 | [specimen-natural-places-data](https://github.com/mush-dot-com/specimen-natural-places-data) | [Demo](https://mush-dot-com.github.io/specimen-natural-places-data/) |
