@@ -14,7 +14,7 @@ Install from the GitHub release. Save the example as `example.mjs` and run `node
 [Open the runnable example / 実行用サンプル](examples/quickstart.mjs)
 
 ```sh
-npm install https://github.com/mush-dot-com/specimen-locale-rules-data/releases/download/v0.2.0/specimen-locale-rules-data-0.2.0.tgz
+npm install https://github.com/mush-dot-com/specimen-locale-rules-data/releases/download/v0.2.1/specimen-locale-rules-data-0.2.1.tgz
 ```
 
 ```js

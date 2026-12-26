@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Include the linked quickstart example in the package and test README links.
+
 ## 0.2.0 (2026-12-21)
 - Added `validateLocaleRulesTsv(text)` with 1-based line numbers, column names, BOM/CRLF support, header checks, duplicate row detection, and strict URL/policy/candidate validation.
 - Added `parseLocaleRulesTsvStrict(text)`, `LocaleRulesValidationError`, and `loadLocaleRuleRowsStrict()`.
